@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/icon.svg" width="120" alt="freqtrade-macro-trend logo">
+  <img src="docs/icon.png" width="120" alt="freqtrade-macro-trend logo">
 </p>
 
 <h1 align="center">freqtrade-macro-trend</h1>
@@ -134,7 +134,7 @@ python3 run/monthly_checkup.py
 freqtrade-macro-trend/
 ├── .github/workflows/test.yml         # CI 自动校验
 ├── config.example.json                # 脱敏示例配置（默认 dry_run: true）
-├── docs/icon.svg                      # 项目矢量 Logo
+├── docs/icon.png                      # 项目 Logo
 ├── requirements.txt                   # Python 依赖
 ├── run/
 │   ├── zh_dashboard.py                # 免登录中文只读看板

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/icon.svg" width="120" alt="freqtrade-macro-trend logo">
+  <img src="docs/icon.png" width="120" alt="freqtrade-macro-trend logo">
 </p>
 
 <h1 align="center">freqtrade-macro-trend</h1>
