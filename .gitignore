@@ -1,0 +1,29 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pip-cache/
+.pythonuserbase/
+
+# Local runtime config & secrets (never commit!)
+config.json
+*.env
+.env
+
+# Freqtrade runtime databases, logs, and market data
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.log
+user_data/data/
+user_data/backtest_results/
+user_data/hyperopt_results/
+user_data/logs/
+reports/
+
+# OS & editor junk
+.DS_Store
+.vscode/
+.idea/
